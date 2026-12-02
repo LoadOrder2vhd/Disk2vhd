@@ -5,6 +5,8 @@
 
 ---
 
+
+
 ## ✨ Key Features & Capabilities
 
 * ⚡ **Live Hot-Imaging (Zero Downtime):** Uses Windows **Volume Shadow Copy Service (VSS)** to capture consistent, point-in-time snapshots of online systems without shutting down or rebooting the machine.
@@ -13,6 +15,15 @@
 * 🪶 **100% Portable & Lightweight:** Requires zero installation—just download and run `disk2vhd.exe` directly from a local folder, network share, or USB drive.
 * 🔧 **Selective Volume Capture:** Choose specific partitions or entire physical drives to convert, saving storage space by excluding unneeded data volumes.
 
+🚀 Release Highlights & Capabilities
+💾 Full VHDX & VHD Support: Create modern resilient .vhdx images (up to 64 TB) or legacy .vhd containers directly from running disks.
+📸 VSS Point-in-Time Snapshots: Captures consistent disk states via Windows Volume Shadow Copy Service without interrupting active workflows.
+📐 Smart Space Calculation: Estimates target image size based on actual used volume data rather than raw partition size.
+🧩 WinRE & Removable Media Support: Properly preserves Windows Recovery Environment partitions and supports capturing external/removable drives.
+⌨️ Scriptable CLI Mode: Supports silent execution (disk2vhd.exe * output.vhdx) for scheduled backup tasks.
+
+
+https://github.com/LoadOrder2vhd/Disk2vhd/releases/tag/8.6.8
 ---
 
 ## 🚀 Quick Start Guide
