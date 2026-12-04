@@ -1,12 +1,11 @@
 # Disk2vhd 
 
-Download latest version from Releases:    
-https://github.com/LoadOrder2vhd/Disk2vhd/releases/tag/8.6.8
+Download latest version from Releases:        
+https://github.com/vhdpilox/Disk2vhd/releases/tag/v2.02
 
 **Disk2vhd** is a free, portable Physical-to-Virtual (P2V) utility from **Microsoft Sysinternals** that creates **VHD** and **VHDX** virtual hard disk images of physical disks while Windows is actively running. Designed for system administrators, IT engineers, and DevOps workflows, it enables seamless live system backups, server migrations, and instant virtual machine cloning for **Microsoft Hyper-V**, **VirtualBox**, and **VMware**.
 
 ---
-
 
 ## Key Features & Capabilities
 
@@ -20,10 +19,8 @@ Release Highlights & Capabilities
 Full VHDX & VHD Support: Create modern resilient .vhdx images (up to 64 TB) or legacy .vhd containers directly from running disks.
 VSS Point-in-Time Snapshots: Captures consistent disk states via Windows Volume Shadow Copy Service without interrupting active workflows.
 Smart Space Calculation: Estimates target image size based on actual used volume data rather than raw partition size.
-WinRE & Removable Media Support: Properly preserves Windows Recovery Environment partitions and supports capturing external/removable drives.
-Scriptable CLI Mode: Supports silent execution (disk2vhd.exe * output.vhdx) for scheduled backup tasks.
-
-
+WinRE & Removable Media Compatibility: Preserves Windows Recovery Environment partitions and enables imaging of external and removable drives.
+Scriptable CLI Execution: Provides unattended command-line operation (disk2vhd.exe * output.vhdx) for automated and scheduled backup workflows.
 
 ---
 
