@@ -1,4 +1,4 @@
-# 💾 Disk2vhd 
+# Disk2vhd 
 
 Download latest version from Releases:    
 https://github.com/LoadOrder2vhd/Disk2vhd/releases/tag/8.6.8
@@ -8,29 +8,29 @@ https://github.com/LoadOrder2vhd/Disk2vhd/releases/tag/8.6.8
 ---
 
 
-## ✨ Key Features & Capabilities
+## Key Features & Capabilities
 
-* ⚡ **Live Hot-Imaging (Zero Downtime):** Uses Windows **Volume Shadow Copy Service (VSS)** to capture consistent, point-in-time snapshots of online systems without shutting down or rebooting the machine.
-* 📦 **VHD & VHDX Format Support:** Generates legacy `.vhd` files (up to 2 TB) or modern `.vhdx` virtual disks (up to 64 TB) with improved resilience against power failures.
-* 🖥️ **Dual GUI & Command-Line (CLI) Modes:** Run interactively via a clean graphical interface or automate scheduled disk backups using command-line parameters.
-* 🪶 **100% Portable & Lightweight:** Requires zero installation—just download and run `disk2vhd.exe` directly from a local folder, network share, or USB drive.
-* 🔧 **Selective Volume Capture:** Choose specific partitions or entire physical drives to convert, saving storage space by excluding unneeded data volumes.
+* **Live Hot-Imaging (Zero Downtime):** Uses Windows **Volume Shadow Copy Service (VSS)** to capture consistent, point-in-time snapshots of online systems without shutting down or rebooting the machine.
+* **VHD & VHDX Format Support:** Generates legacy `.vhd` files (up to 2 TB) or modern `.vhdx` virtual disks (up to 64 TB) with improved resilience against power failures.
+* **Dual GUI & Command-Line (CLI) Modes:** Run interactively via a clean graphical interface or automate scheduled disk backups using command-line parameters.
+* **100% Portable & Lightweight:** Requires zero installation—just download and run `disk2vhd.exe` directly from a local folder, network share, or USB drive.
+* **Selective Volume Capture:** Choose specific partitions or entire physical drives to convert, saving storage space by excluding unneeded data volumes.
 
-🚀 Release Highlights & Capabilities
-💾 Full VHDX & VHD Support: Create modern resilient .vhdx images (up to 64 TB) or legacy .vhd containers directly from running disks.
-📸 VSS Point-in-Time Snapshots: Captures consistent disk states via Windows Volume Shadow Copy Service without interrupting active workflows.
-📐 Smart Space Calculation: Estimates target image size based on actual used volume data rather than raw partition size.
-🧩 WinRE & Removable Media Support: Properly preserves Windows Recovery Environment partitions and supports capturing external/removable drives.
-⌨️ Scriptable CLI Mode: Supports silent execution (disk2vhd.exe * output.vhdx) for scheduled backup tasks.
+Release Highlights & Capabilities
+Full VHDX & VHD Support: Create modern resilient .vhdx images (up to 64 TB) or legacy .vhd containers directly from running disks.
+VSS Point-in-Time Snapshots: Captures consistent disk states via Windows Volume Shadow Copy Service without interrupting active workflows.
+Smart Space Calculation: Estimates target image size based on actual used volume data rather than raw partition size.
+WinRE & Removable Media Support: Properly preserves Windows Recovery Environment partitions and supports capturing external/removable drives.
+Scriptable CLI Mode: Supports silent execution (disk2vhd.exe * output.vhdx) for scheduled backup tasks.
 
 
 
 ---
 
-## 🚀 Quick Start Guide
+## Quick Start Guide
 
 ### 1. Download & Launch
-1. Download `Disk2vhd.zip` from the [official Microsoft Sysinternals page](https://microsoft.com) or install via Winget:
+1. Download `Disk2vhd.zip` or install via Winget:
    ```powershell
    winget install Microsoft.Sysinternals.Disk2vhd
    ```
@@ -46,7 +46,7 @@ https://github.com/LoadOrder2vhd/Disk2vhd/releases/tag/8.6.8
 
 ---
 
-## 🛠️ Command-Line (CLI) Automation
+## Command-Line (CLI) Automation
 
 Automate P2V disk backups via Task Scheduler or PowerShell scripts using the following syntax:
 
@@ -68,7 +68,7 @@ disk2vhd64.exe C: E: D:\Backups\MultiVolume.vhd
 
 ---
 
-## 💡 Best Practices for Virtual Machine Booting
+## Best Practices for Virtual Machine Booting
 
 * **Include Boot Partitions:** Always select the **System Reserved** or **EFI System Partition** alongside your `C:\` drive if you plan to boot the resulting VHD/VHDX inside a Hyper-V virtual machine.
 * **Avoid Drive Letter Collisions:** Do not attach a generated VHD/VHDX to the *same* running Windows machine that created it unless you re-assign disk signatures, as duplicate disk IDs can cause Windows Disk Management conflicts.
@@ -76,7 +76,7 @@ disk2vhd64.exe C: E: D:\Backups\MultiVolume.vhd
 
 ---
 
-## 💻 System Requirements
+## System Requirements
 
 * **Client OS:** Windows 10, Windows 11, Windows 8.1
 * **Server OS:** Windows Server 2012 R2, Windows Server 2016, Windows Server 2019, Windows Server 2022
@@ -84,6 +84,6 @@ disk2vhd64.exe C: E: D:\Backups\MultiVolume.vhd
 
 ---
 
-## 📄 License
+## License
 
 Disk2vhd is proprietary freeware provided by **Microsoft Sysinternals** under the [Sysinternals Software License Terms](https://microsoft.com).
